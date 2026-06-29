@@ -1,0 +1,10 @@
+# Vercel
+.vercel
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Node (not needed for this static site, but safe to ignore)
+node_modules
